@@ -1,0 +1,649 @@
+
+/* Configurações gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ed;
+    color: #292522;
+    padding: 30px 20px;
+}
+
+/* Área principal */
+main {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Ajustes para celulares */
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    main {
+        width: 100%;
+    }
+}
+
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f7f3ed;
+    color: #292522;
+    min-height: 100vh;
+    padding: 30px 20px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* CABEÇALHO */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #d96b27;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #756d65;
+    font-size: 1rem;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header p {
+        font-size: 0.9rem;
+    }
+}
+
+
+/* CONFIGURAÇÃO DA RECEITA */
+#configuracao {
+    background-color: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(41, 37, 34, 0.06);
+    margin-bottom: 24px;
+}
+
+/* TÍTULOS */
+#configuracao h2 {
+    font-size: 1.3rem;
+    margin-bottom: 22px;
+    color: #292522;
+}
+
+/* CAMPOS */
+#configuracao label {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #514941;
+}
+
+#configuracao input,
+#configuracao select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded8d0;
+    border-radius: 9px;
+    background-color: #fdfcfb;
+    color: #292522;
+    font-size: 1rem;
+    outline: none;
+    margin-bottom: 20px;
+}
+
+/* DESTAQUE AO SELECIONAR UM CAMPO */
+#configuracao input:focus,
+#configuracao select:focus {
+    border-color: #d96b27;
+    box-shadow: 0 0 0 3px rgba(217, 107, 39, 0.12);
+}
+
+/* BOTÕES */
+#configuracao button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background-color: #d96b27;
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#configuracao button:hover {
+    background-color: #bd581c;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    #configuracao {
+        padding: 20px 16px;
+    }
+
+    #configuracao h2 {
+        font-size: 1.15rem;
+    }
+
+    #configuracao input,
+    #configuracao select {
+        padding: 14px;
+    }
+}
+
+
+/* LISTA DE INGREDIENTES */
+#lista-ingredientes {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 18px;
+}
+
+/* CADA INGREDIENTE */
+.ingrediente-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px;
+    background-color: #ffffff;
+    border: 1px solid #eee7df;
+    border-radius: 12px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ingrediente-item:hover {
+    border-color: #e6b18f;
+    box-shadow: 0 3px 10px rgba(41, 37, 34, 0.04);
+}
+
+/* TEXTOS DOS INGREDIENTES */
+.ingrediente-item label {
+    font-weight: 600;
+    color: #514941;
+}
+
+/* CAMPOS DOS INGREDIENTES */
+.ingrediente-item input[type="number"] {
+    width: 90px;
+    padding: 9px;
+    border: 1px solid #ded8d0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+}
+
+/* CHECKBOX */
+.ingrediente-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #d96b27;
+    cursor: pointer;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    .ingrediente-item {
+        padding: 13px;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .ingrediente-item input[type="number"] {
+        width: 80px;
+    }
+}
+
+
+/* ÁREA DE RESULTADOS */
+#resultado-ingredientes {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+/* CADA LINHA DO RESULTADO */
+#resultado-ingredientes p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 16px;
+    background-color: #ffffff;
+    border: 1px solid #eee7df;
+    border-radius: 10px;
+    font-size: 0.95rem;
+}
+
+/* PESO TOTAL */
+#peso-total {
+    display: block;
+    margin-top: 18px;
+    padding: 20px;
+    background-color: #d96b27;
+    color: #ffffff;
+    border-radius: 12px;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+    #resultado-ingredientes p {
+        padding: 13px;
+        font-size: 0.9rem;
+    }
+
+    #peso-total {
+        font-size: 1.3rem;
+    }
+}
+
+
+/* GUIA DE GRAMATURAS */
+#guia-gramaturas {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 18px;
+}
+
+#guia-gramaturas button {
+    flex: 1;
+    padding: 12px 8px;
+    border: 1px solid #e5c4ad;
+    border-radius: 9px;
+    background-color: #fff8f2;
+    color: #c45c20;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#guia-gramaturas button:hover {
+    background-color: #d96b27;
+    color: #ffffff;
+    border-color: #d96b27;
+}
+
+/* CELULAR */
+@media (max-width: 400px) {
+    #guia-gramaturas {
+        flex-wrap: wrap;
+    }
+
+    #guia-gramaturas button {
+        min-width: 80px;
+    }
+}
+
+
+/* LAYOUT DAS COLUNAS */
+.layout-colunas {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* SELETOR DE MASSA */
+#selecao-massa {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 18px rgba(41, 37, 34, 0.06);
+}
+
+#selecao-massa h2 {
+    margin-bottom: 14px;
+}
+
+#selecao-massa select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ded8d0;
+    border-radius: 9px;
+    font-size: 1rem;
+    background-color: #fdfcfb;
+}
+
+/* INGREDIENTES */
+#ingredientes {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(41, 37, 34, 0.06);
+}
+
+#ingredientes h2 {
+    margin-bottom: 18px;
+}
+
+/* RESULTADO */
+#resultado {
+    background-color: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    margin-top: 24px;
+    box-shadow: 0 4px 18px rgba(41, 37, 34, 0.06);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 750px) {
+    .layout-colunas {
+        grid-template-columns: 1fr;
+    }
+
+    #selecao-massa,
+    #configuracao,
+    #ingredientes,
+    #resultado {
+        padding: 20px 16px;
+    }
+}
+
+/* GARANTE QUE ELEMENTOS OCULTOS CONTINUEM OCULTOS */
+#guia-gramaturas {
+    overflow: hidden;
+    max-height: 300px;
+    opacity: 1;
+    transform: translateY(0);
+    transition: max-height 0.4s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+#guia-gramaturas.fechado {
+    max-height: 0;
+    opacity: 0;
+    transform: translateY(-10px);
+    pointer-events: none;
+}
+
+
+
+/* MELHORIAS DE ESPAÇAMENTO E LEITURA */
+
+body {
+    line-height: 1.6;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+main h2 {
+    line-height: 1.3;
+    margin-bottom: 22px;
+}
+
+/* CONFIGURAÇÃO */
+#configuracao label {
+    margin-bottom: 10px;
+}
+
+#configuracao input,
+#configuracao select {
+    margin-top: 4px;
+    margin-bottom: 24px;
+}
+
+/* BOTÕES */
+#configuracao button {
+    margin-top: 8px;
+}
+
+/* INGREDIENTES */
+#lista-ingredientes {
+    gap: 16px;
+}
+
+.ingrediente-item {
+    padding: 18px;
+    min-height: 65px;
+}
+
+/* RESULTADO */
+#resultado-ingredientes {
+    gap: 14px;
+}
+
+#resultado-ingredientes p {
+    padding: 16px 20px;
+    line-height: 1.5;
+}
+
+/* GUIA DE GRAMATURAS */
+#guia-gramaturas {
+    gap: 14px;
+    margin-top: 18px;
+    margin-bottom: 24px;
+}
+
+#guia-gramaturas h3 {
+    margin-bottom: 8px;
+}
+
+.opcao-gramatura {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.opcao-gramatura p {
+    line-height: 1.5;
+}
+
+/* ESPAÇAMENTO NO CELULAR */
+@media (max-width: 600px) {
+    main h2 {
+        margin-bottom: 18px;
+    }
+
+    .ingrediente-item {
+        padding: 16px;
+    }
+
+    #resultado-ingredientes p {
+        padding: 14px;
+    }
+}
+
+
+#guia-gramaturas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+#guia-gramaturas h3 {
+    grid-column: 1 / -1;
+}
+
+.opcao-gramatura {
+    background-color: #fff8f2;
+    border: 1px solid #eee0d3;
+    border-radius: 10px;
+    padding: 12px;
+    justify-content: space-between;
+}
+
+.opcao-gramatura p {
+    font-size: 0.9rem;
+    color: #514941;
+}
+
+@media (max-width: 600px) {
+    #guia-gramaturas {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ESPAÇAMENTO DOS CAMPOS DE CONFIGURAÇÃO */
+#configuracao label[for="quantidade-pizzas"] {
+    margin-top: 18px;
+    display: block;
+}
+
+/* ESPAÇAMENTO DO PESO TOTAL */
+#resultado > p {
+    margin-top: 24px;
+    padding-top: 12px;
+}
+
+/* Rolagem automática até o resultado */
+#resultado {
+    scroll-margin-top: 20px;
+}
+
+
+/* =================================
+   TEMA ESCURO - PIZZARATIO
+================================= */
+
+body {
+    background-color: #171717;
+    color: #f5f5f5;
+    color-scheme: dark;
+}
+
+/* Cabeçalho */
+header h1 {
+    color: #f2c94c;
+}
+
+header p {
+    color: #a3a3a3;
+}
+
+/* Cards principais */
+#selecao-massa,
+#configuracao,
+#ingredientes,
+#resultado {
+    background-color: #242424;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Títulos */
+main h2,
+#configuracao h2 {
+    color: #f5f5f5;
+}
+
+/* Labels */
+#configuracao label,
+.ingrediente-item label {
+    color: #d4d4d4;
+}
+
+/* Campos de entrada */
+#configuracao input,
+#configuracao select,
+#selecao-massa select,
+.ingrediente-item input[type="number"] {
+    background-color: #303030;
+    color: #f5f5f5;
+    border: 1px solid #454545;
+    color-scheme: dark;
+}
+
+/* Destaque dos campos */
+#configuracao input:focus,
+#configuracao select:focus,
+#selecao-massa select:focus,
+.ingrediente-item input[type="number"]:focus {
+    border-color: #f2c94c;
+    box-shadow: 0 0 0 3px rgba(242, 201, 76, 0.12);
+}
+
+/* Botões principais */
+#configuracao button {
+    background-color: #f2c94c;
+    color: #171717;
+}
+
+#configuracao button:hover {
+    background-color: #dfb535;
+}
+
+/* Ingredientes */
+.ingrediente-item {
+    background-color: #303030;
+    border-color: #414141;
+}
+
+.ingrediente-item:hover {
+    border-color: #b99a36;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.ingrediente-item input[type="checkbox"] {
+    accent-color: #f2c94c;
+}
+
+/* Guia de gramaturas */
+.opcao-gramatura {
+    background-color: #303030;
+    border-color: #454545;
+}
+
+.opcao-gramatura p {
+    color: #d4d4d4;
+}
+
+#guia-gramaturas button {
+    background-color: #383326;
+    color: #f2c94c;
+    border-color: #75632d;
+}
+
+#guia-gramaturas button:hover {
+    background-color: #f2c94c;
+    color: #171717;
+    border-color: #f2c94c;
+}
+
+/* Resultado */
+#resultado-ingredientes p {
+    background-color: #303030;
+    border-color: #414141;
+    color: #f5f5f5;
+}
+
+/* Peso total */
+#peso-total {
+    background-color: #f2c94c;
+    color: #171717;
+}

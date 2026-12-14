@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PizzaRatio | Calculadora de Massas</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>PizzaRatio</h1>
+        <p>Calculadora de formulações de pizza</p>
+    </header>
+
+    
+<main>
+
+    <section id="selecao-massa">
+        <h2>Escolha sua massa</h2>
+
+        <select id="tipo-massa">
+            <option value="">Selecione uma massa</option>
+            <option value="tradicional">Tradicional / Italiana</option>
+            <option value="pan">Massa Pan</option>
+            <option value="paulista">Paulista / Brasileira</option>
+            <option value="chocolate">Massa de Chocolate</option>
+        </select>
+    </section>
+
+    <div class="layout-colunas">
+
+        <section id="configuracao">
+            <h2>Configuração da produção</h2>
+
+            <div class="campo-peso">
+                <label for="peso-bolinha">
+                    Peso de cada bolinha (g)
+                </label>
+
+                <input type="number" id="peso-bolinha" min="1">
+
+                <button type="button" id="btn-gramaturas">
+                    Consultar gramaturas
+                </button>
+            </div>
+
+            <div id="guia-gramaturas" class="fechado">
+
+                <h3>Guia de gramaturas</h3>
+
+                <div class="opcao-gramatura">
+                    <p>Pizza brotinho: 120–150 g</p>
+                    <button type="button" data-peso="135">Escolher</button>
+                </div>
+
+                <div class="opcao-gramatura">
+                    <p>Pizza média: 200–250 g</p>
+                    <button type="button" data-peso="225">Escolher</button>
+                </div>
+
+                <div class="opcao-gramatura">
+                    <p>Pizza grande: 280–320 g</p>
+                    <button type="button" data-peso="300">Escolher</button>
+                </div>
+
+            </div>
+
+            <label for="quantidade-pizzas">
+                Quantidade de pizzas
+            </label>
+
+            <input type="number" id="quantidade-pizzas" min="1">
+
+            <button type="button" id="btn-calcular">
+                Calcular receita
+            </button>
+        </section>
+
+        <section id="ingredientes">
+            <h2>Ingredientes da formulação</h2>
+
+            <div id="lista-ingredientes">
+                <!-- Ingredientes serão adicionados pelo JavaScript -->
+            </div>
+        </section>
+
+    </div>
+
+    <section id="resultado">
+        <h2>Resultado da receita</h2>
+
+        <div id="resultado-ingredientes">
+            <!-- Quantidades calculadas pelo JavaScript -->
+        </div>
+
+        <p id="">
+            Peso total da massa:
+            <strong id="peso-total">0 g</strong>
+        </p>
+    </section>
+
+</main>
+
+
+    <footer>
+        <p>PizzaRatio © 2026</p>
+    </footer>
+
+    <script src="js/receitas.js"></script>
+    <script src="js/calculadora.js"></script>
+
+</body>
+
+</html>
